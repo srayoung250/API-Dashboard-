@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>API Dashboard Project</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1 class="main-title">JavaScript API Dashboard</h1>
+    <div class="grid-container">
+      <section class="grid-item" id="fox-api">
+        <h2>🦊 Random Fox</h2>
+        <button class="button" id="get-fox-image">Get Fox</button>
+        <div class="output" id="fox-output"></div>
+      </section>
+
+      <section class="grid-item" id="cat-api">
+        <h2>😺 Random Cat Fact</h2>
+        <button class="button" id="get-cat-fact">Get Cat Fact</button>
+        <div class="output" id="cat-output"></div>
+      </section>
+
+      <section class="grid-item" id="weather-api">
+        <h2>☀️ Weather Info</h2>
+        <input type="text" id="city-input" placeholder="Zipcode or city name..."></input>
+        <button class="button" id="get-weather">Get Weather</button>
+        <div class="output" id="weather-output"></div>
+      </section>
+
+      <section class="grid-item" id="currency-api">
+        <h2>💱 Currency Rates</h2>
+        <input id="currency-from" placeholder="Currency from"></input>
+        <input id="currency-to"placeholder="Currency to"></input>
+        <button class="button" id="get-rates">Get Rates</button>
+        <div class="output" id="currency-output"></div>
+      </section>
+
+      <section class="grid-item" id="movies-api">
+        <h2>🍿 Movies</h2>
+        <input id="movie-input" placeholder="Avatar"></input>
+        <button class="button" id="movie-button">Get Movies</button>
+        <div class="output" id="movies-output"></div>
+      </section>
+
+      <section class="grid-item" id="github-api">
+        <h2>🧑‍💻 GitHub User</h2>
+        <input id="user-input" placeholder="Enter username"></input>
+        <button class="button" id="get-user">Get User</button>
+        <div class="output github" id="github-output"></div>
+      </section>
+
+      <section class="grid-item" id="joke-api">
+        <h2>🤣 Random Joke</h2>
+        <button class="button" id="get-joke">Get Joke</button>
+        <div class="output" id="joke-output"></div>
+      </section>
+
+      <section class="grid-item" id="public-api">
+        <h2>✨Star Wars Wiki ✨</h2>
+        <select id="sw-category">
+            <option value="people">Characters</option>
+            <option value="planets">Planets</option>
+            <option value="films">Movies</option>
+            <option value="vehicles">Vehicles</option>
+             <option value="starships">Starships</option>
+        </select>
+        <input id="starwars-api" placeholder="e.g. Luke, Tatooine, Hoth.."></input>
+        <button class="button" id="get-sw-data">Search the Galaxy</button>
+        <div class="output" id="sw-output"></div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
