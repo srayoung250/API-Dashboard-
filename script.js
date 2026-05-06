@@ -184,7 +184,7 @@ weatherButton.addEventListener("click", getWeather);
 const movieInput = document.getElementById("movie-input"),
   movieButton = document.getElementById("movie-button"),
   movieDiv = document.getElementById("movies-output"),
-  apiKey = "008ba90478a60f94de161c4ca9642632";
+  apiKey = "enteryourkey";
 
 async function getMovie() {
   const searchTerm = movieInput.value;
@@ -254,7 +254,7 @@ async function getUser() {
 userButton.addEventListener("click", getUser);
 
 //Currency Rates
-const apiCurrencyKey = "60d25ee573a6e3864ffbe14b",
+const apiCurrencyKey = "enteryourkey",
   currencyFrom = document.getElementById("currency-from"),
   currencyTo = document.getElementById("currency-to"),
   getRates = document.getElementById("get-rates"),
